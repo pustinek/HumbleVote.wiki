@@ -22,7 +22,7 @@ Placeholders that can be used in the ```rewards``` section of a reward
 
 | Placeholder  | Description |
 | ------------- | ------------- |
-| `{player.name}`  | Player name |
+| `{player}`  | Player name |
 | `{player.uuid}`  | Player UUID |
 | `{reward.id}`  | ID of the reward |
 | `{reward.name}`  | Name specified in `gui section` |
