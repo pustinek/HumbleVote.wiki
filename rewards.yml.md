@@ -26,6 +26,7 @@ Placeholders that can be used in the ```rewards``` section of a reward
 | `{player.uuid}`  | Player UUID |
 | `{reward.id}`  | ID of the reward |
 | `{reward.name}`  | Name specified in `gui section` |
+| `{prefix}`  | Prefix of the plugin specified in `config.yml` |
 
 If your server is using Vault economy, you have the ability to use `money <amount> -> ex: money 1000` to give money to players
 
