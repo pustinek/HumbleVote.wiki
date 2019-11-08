@@ -1,13 +1,13 @@
 Rewards are defined in the rewards.yml file. Rewards give you the option to specify different kind of rewards that player can get when they vote. This file is highly customizable and every option is described bellow.
 
-### Options
+## Options
 
 | Option  | Description |
 | ------------- | ------------- |
 | `type`  | Possible options are `ONETIME \| MONTHLY \| ONVOTE \| ANYTIME`  |
 | `claimable`  | Should the reward be claimed via GUI ... `true` -> player has to claim it via GUI, `false` -> given to player on vote  |
 
-### Rewards section
+## Rewards section
 
 Options that can be used in the ```rewards``` section of a reward
 
@@ -28,9 +28,8 @@ Placeholders that can be used in the ```rewards``` section of a reward
 | `{reward.name}`  | Name specified in `gui section` |
 | `{prefix}`  | Prefix of the plugin specified in `config.yml` |
 
-If your server is using Vault economy, you have the ability to use `money <amount> -> ex: money 1000` to give money to players
 
-### Requirements section
+## Requirements section
 Placeholders that can be used in the ```requirements``` section of a reward
 
 | Placeholder  | Description |
@@ -40,6 +39,22 @@ Placeholders that can be used in the ```requirements``` section of a reward
 | `{votes.server.total}`  | Votes acquired by the whole server   |
 | `{votes.server.month}`  | Player required votes received in the current month  |
 | `{votes.points}`  | Player voting points (points are removed on reward claim)  |
+
+###
+**1. Example** <br>
+Player requires 100 votes that were obtained from the start of using this plugin and 20 votes obtained in the running month. 
+```
+requirements: 
+ - {votes.total} 100
+ - {votes.month} 20
+```
+**2. Example** <br>
+For the player to get the reward the whole server has to receive 3000 votes this month and the player needs 20 monthly votes
+```
+requirements: 
+ - {votes.server.month} 3000
+ - {votes.month} 20
+```
 
 ### GUI section
 Placeholders that can be used in the ```GUI``` section of a reward
@@ -60,8 +75,10 @@ Placeholders that can be used in the ```GUI``` section of a reward
 | `{config.claimable}`  | is the reward claimable as set in the file | `true\|false` |
 | `{config.type}`  | type of rewards | `ONVOTE \| MONTHLY \| ONETIME`|
 
-## Example of rewards.yml
+## Examples of rewards:
 
+
+**1. Example - when player votes** <br>
 ```
 rewards:
   basic_vote: #This line should be unique (id)
@@ -80,5 +97,23 @@ rewards:
           - "Vote on one of the websites to get the rewards"
           - "get the reward every time you vote"
 ```
-
-
+**2. Example - Monthly reward** <br>
+Player will be able to claim the reward every month when he reaches 100 votes
+```
+  monthly_votes: #This line should be unique (id)
+      enabled: true
+      type: "MONTHLY"
+      claimable: true
+      requirements: 
+        - {votes.month} 100
+      rewards:
+        - "money 3000"
+        - "message {player} You voted so you receive 2000 $"
+      gui:
+        name: "monthly_50_votes"
+        material: DIAMOND
+        enchanted: false
+        lore:
+          - "{votes.month}/{requirements.month} monthly votes"
+          - "Vote on one of the websites to get the rewards"
+```
