@@ -8,7 +8,8 @@ Rewards are defined in the rewards.yml file. Rewards give you the option to spec
 | `claimable`  | Should the reward be claimed via GUI ... `true` -> player has to claim it via GUI, `false` -> given to player on vote  |
 
 ### Rewards section
-Placeholders that can be used in the ```rewards``` section of a reward
+
+Options that can be used in the ```rewards``` section of a reward
 
 | Option type | Description | Example |
 | ------------- | ------------- | ------------- |
@@ -16,6 +17,8 @@ Placeholders that can be used in the ```rewards``` section of a reward
 | `cmd`  | Execute command | `cmd give {player.name} diamond 1 ` |
 | `message` | Message player | `message You received reward {reward.name}` |
 | `broadcast` | Broadcast message | `broadcast {player.name} recieved {reward.name} from voting !` |
+
+Placeholders that can be used in the ```rewards``` section of a reward
 
 | Placeholder  | Description |
 | ------------- | ------------- |
