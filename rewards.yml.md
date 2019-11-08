@@ -7,12 +7,22 @@ Rewards are defined in the rewards.yml file. Rewards give you the option to spec
 | `type`  | Possible options are `ONETIME \| MONTHLY \| ONVOTE \| ANYTIME`  |
 | `claimable`  | Should the reward be claimed via GUI ... `true` -> player has to claim it via GUI, `false` -> given to player on vote  |
 
-### Commands section
-Placeholders that can be used in the ```commands``` section of a reward
+### Rewards section
+Placeholders that can be used in the ```rewards``` section of a reward
+
+| Option type | Description | Example |
+| ------------- | ------------- | ------------- |
+| `money`  | Give money to player | `money 3000` |
+| `cmd`  | Execute command | `cmd give {player.name} diamond 1 ` |
+| `message` | Message player | `message You received reward {reward.name}` |
+| `broadcast` | Broadcast message | `broadcast {player.name} recieved {reward.name} from voting !` |
 
 | Placeholder  | Description |
 | ------------- | ------------- |
-| `{player}`  | Player that will receive the award|
+| `{player.name}`  | Player name |
+| `{player.uuid}`  | Player UUID |
+| `{reward.id}`  | ID of the reward |
+| `{reward.name}`  | Name specified in `gui section` |
 
 If your server is using Vault economy, you have the ability to use `money <amount> -> ex: money 1000` to give money to players
 
