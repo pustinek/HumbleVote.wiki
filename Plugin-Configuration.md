@@ -1,0 +1,1 @@
+Configuration of file (config.yml, rewards.yml, voteSites.yml...)
