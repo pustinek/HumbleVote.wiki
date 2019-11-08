@@ -30,17 +30,19 @@ Placeholders that can be used in the ```requirements``` section of a reward
 ### GUI section
 Placeholders that can be used in the ```GUI``` section of a reward
 
+`integer` 
+
 | Placeholder  | Description | Return Value |
 | ------------- | ------------- | ------------- |
-| `{requirements.month}`  | Monthly required votes to receive the reward  | `integer` |
-| `{requirements.total}`  | Total required votes to receive the reward  | `integer` |
-| `{requirements.server.month}`  | Monthly server votes required to receive the reward  | `integer` |
-| `{requirements.server.total}`  | Total server votes required to receive the reward  | `integer` |
-| `{requirements.points}`  | Player voting points required   | `integer` |
+| `{requirements.month}`  | Monthly required votes to receive the reward  | `number` |
+| `{requirements.total}`  | Total required votes to receive the reward  | `number` |
+| `{requirements.server.month}`  | Monthly server votes required to receive the reward  | `number` |
+| `{requirements.server.total}`  | Total server votes required to receive the reward  | `number` |
+| `{requirements.points}`  | Player voting points required   | `number` |
 | `{requirements.claimable}`  | Are the requirements met and can be claimed ?  | `string explaining` |
-| `{votes.month}`  | Player votes acquired this month  | `integer` |
-| `{votes.total}`  | Player votes acquired in total  | `integer` |
-| `{votes.points}`  | Player votes acquired in total  | `integer` |
+| `{votes.month}`  | Player votes acquired this month  | `number` |
+| `{votes.total}`  | Player votes acquired in total  | `number` |
+| `{votes.points}`  | Player votes acquired in total  | `number` |
 | `{config.claimable}`  | is the reward claimable as set in the file | `true\|false` |
 | `{config.type}`  | type of rewards | `ONVOTE \| MONTHLY \| ONETIME`|
 
