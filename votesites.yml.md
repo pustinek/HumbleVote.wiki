@@ -21,15 +21,14 @@ Supported placeholders under item lore
 ## Example
 
 ```
-vote_1:
+  vote_1:
     enabled: true
     # vote_url will be displayed when you click on the icon in GUI
-    vote_url:
-      - "&7Vote Link -> &4https://DogeCraft.net/vote1"
+    vote_url: "https://server.net/vote1"
     vote_cooldown: 1440 #cooldown in minutes (1440min == 24h)
     rewards:
       - basic_vote
-    service_site: dogecraft-wiki-1
+    service_site: "dogecraft-wiki-1"
     gui:
       name: Vote_1
       enabled_icon: GREEN_STAINED_GLASS_PANE
