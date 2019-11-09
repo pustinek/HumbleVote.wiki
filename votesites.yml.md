@@ -1,3 +1,6 @@
+## Options
+Options that can be used
+
 | Option | Description |
 | ------------- | ------------- |
 | `enabled`  | Enable vote site  |
