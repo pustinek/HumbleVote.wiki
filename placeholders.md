@@ -2,7 +2,7 @@ There is a placeholderapi expansion available to be downloaded on the expansion 
 
 | Placeholder | Description |
 | ------------- | ------------- |
-| `humblevote_total`  | Player total votes   |
-| `humblevote_month`  | Player monthly votes   |
-| `humblevote_server_total`  | Server total votes   |
-| `humblevote_server_month`  | Server monthly votes   |
+| `%HumbleVote_total%`  | Player total votes   |
+| `%humbleVote_month%`  | Player monthly votes   |
+| `%HumbleVote_server_total%`  | Server total votes   |
+| `%HumbleVote_server_month%`  | Server monthly votes   |
