@@ -7,6 +7,8 @@
 | `service_site`  | Site of the vote, this is important for the votes to be accepted correctly  |
 | `gui`  | GUI options for Menu  |
 
+## Example
+
 ```
 vote_1:
     enabled: true
