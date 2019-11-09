@@ -10,7 +10,7 @@ Options that can be used
 | `service_site`  | Site of the vote, this is important for the votes to be accepted correctly  |
 | `gui`  | GUI options for Menu  |
 
-## Placeholders
+## GUI lore Placeholders
 Supported placeholders under item lore
 
 | Placeholder | Description |
