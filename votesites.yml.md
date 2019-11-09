@@ -1,3 +1,11 @@
+| Option | Description |
+| ------------- | ------------- |
+| `enabled`  | Enable vote site  |
+| `vote_url`  | URL that gets pasted once you click the icon in GUI  |
+| `vote_cooldown`  | Cooldown between voting in minutes `(1440minutes == 24hours)`  |
+| `rewards`  | Array of rewards that get checked on vote - specified in rewards.yml  |
+
+
 ```
 vote_1:
     enabled: true
