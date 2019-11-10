@@ -1,5 +1,7 @@
+
+
 ## Options
-Options that can be used
+Options that can be used under the `vote_sites` section
 
 | Option | Description |
 | ------------- | ------------- |
