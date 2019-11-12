@@ -45,8 +45,8 @@ Placeholders that can be used in the ```requirements``` section of a reward
 Player requires 100 votes that were obtained from the start of using this plugin and 20 votes obtained in the running month. 
 ```
 requirements: 
- - {votes.total} 100
- - {votes.month} 20
+ - "{votes.total} 100"
+ - "{votes.month} 20"
 ```
 **2. Example** <br>
 For the player to get the reward the whole server has to receive 3000 votes this month and the player needs 20 monthly votes
