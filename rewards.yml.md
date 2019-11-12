@@ -52,8 +52,8 @@ requirements:
 For the player to get the reward the whole server has to receive 3000 votes this month and the player needs 20 monthly votes
 ```
 requirements: 
- - {votes.server.month} 3000
- - {votes.month} 20
+ - "{votes.server.month} 3000"
+ - "{votes.month} 20"
 ```
 
 ### GUI section
