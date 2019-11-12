@@ -105,10 +105,10 @@ Player will be able to claim the reward every month when he reaches 100 votes
       type: "MONTHLY"
       claimable: true
       requirements: 
-        - {votes.month} 100
+        - "{votes.month} 100"
       rewards:
-        - "money 3000"
-        - "message {player} You voted so you receive 2000 $"
+        - "money 10000"
+        - "message {player} You claimed monthly reward so you receive 10 000 $"
       gui:
         name: "monthly_50_votes"
         material: DIAMOND
